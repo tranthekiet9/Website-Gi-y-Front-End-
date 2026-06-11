@@ -1,0 +1,45 @@
+.order-success {
+    display: flex;
+    width: 600px;
+    height: auto;
+    background-color: #fff;
+    padding: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-top: 220px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 140px;
+}
+
+.order-success .text-success{
+    margin: auto;
+    align-content: center;
+    text-align: center;
+}
+
+.text-success .icon-success{
+    font-size: 50px;
+}
+
+.text-success b{
+    font-size: 30px;
+}
+
+.text-success p{
+    font-size: 16px;
+    color: black;
+    margin-bottom: 30px;
+}
+
+.text-success button{
+    background-color: #A0DD9F;
+    border: none;
+    width: 130px;
+    padding: 10px;
+}
+
+.text-success button a{
+    color:white;
+    text-decoration: none;
+    font-size: 20px;
+}

@@ -1,0 +1,187 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #A0DD9F;
+  color: #fff;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+}
+
+.logo img {
+  width: 15%;
+  cursor: pointer;
+  display: flex;
+  margin: 0;
+  justify-items: center;
+}
+
+.nav {
+  font-size: 20px;
+  list-style: none;
+  padding: 0;
+  margin:0;
+  display: flex;
+}
+
+.nav-item {
+  position: relative;
+  display: flex;
+  margin:auto;
+  gap:30px;
+}
+
+.nav-item a {
+  text-decoration: none;
+  color: #fff;
+  padding: 10px 15px;
+}
+
+.search-bar {
+  margin:auto;
+  display: flex;
+  align-items: center;
+  justify-items: center;
+}
+
+.search-bar input {
+  padding: 5px;
+  font-size: 16px;
+  width: 300px;
+}
+
+.search-bar button {
+  padding: 5px 10px;
+  font-size: 16px;
+  background-color: #A0DD9F;
+  border: 1px solid black;
+}
+.cart-icon {
+  margin: auto;
+  cursor: pointer;
+  font-size: 30px;
+  justify-items: right;
+}
+
+.cart-icon a{
+  text-decoration: none;
+  color: white;
+}
+
+.icon-register{
+  font-size: 30px;
+  margin-right: 50px;
+}
+
+.login-register {
+  position: relative;
+}
+
+.login-register-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: -20px;
+  background-color: #A0DD9F;
+  padding: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+  gap:10px;
+  width: 170px;
+  z-index: 1;
+}
+
+.login-register-menu a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  padding: 5px 0;
+}
+
+.login-register:hover .login-register-menu {
+  display: flex;
+}
+.carousel-inner img {
+  height: 450px;
+  margin-top: 70px;
+}
+.products {
+  width: 100%;
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+main{
+  margin-top: 10px;
+}
+.products{
+  display: flex;
+  margin-top:10px;
+}
+.product {
+  border: 1px solid #d2d2d2;
+  padding: 10px;
+  margin: auto;
+  width: 20%;
+  box-sizing: border-box;
+  text-align: center;
+}
+.product a{
+  text-decoration: none;
+  color: black;
+}
+.product img {
+  width: 100%;
+  height: 300px;
+}
+
+.product .price{
+  display: flex;
+  justify-content: center;
+  gap:10px;
+}
+.product .initial-price{
+  color: rgb(117, 117, 117);
+  text-decoration: line-through;
+}
+footer {
+  width: 100%;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  background-color: #A0DD9F;
+  margin-top: 10px;
+  padding: 10px 20px;
+}
+.footer {
+  list-style: none;
+  padding: 0;
+  margin: auto;
+  display: flex;
+  gap:100px;
+  align-items: center;
+  justify-items: center;
+}
+.region{
+  display: flex;
+}
+.footer-item {
+  position: relative;
+  align-items: center;
+  display: flex;
+  gap:100px;
+}
+.footer-item a {
+  text-decoration: none;
+  color: #fff;
+}

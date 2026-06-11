@@ -1,0 +1,63 @@
+.register-container {
+    margin-top: 100px;
+    background-color: #fff;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 0 10px #0000001a;
+    width: 400px;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+.register-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.register-container form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+.register-container form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.register-container form input[type="text"],
+.register-container form input[type="password"],
+.register-container form input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    box-sizing: border-box;
+}
+.register-container form .full-width {
+    grid-column: span 2;
+}
+.register-container form .checkbox-container {
+    display: flex;
+    align-items: center;
+    grid-column: span 2;
+    font-size: 0.9em;
+}
+.register-container form .checkbox-container input {
+    margin-right: 5px;
+}
+.register-container form button {
+    grid-column: span 2;
+    padding: 10px;
+    border: none;
+    border-radius: 3px;
+    background-color: #28a745;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+}
+.reCAPTCHA{
+    color:#999;
+}
+.register-container form button:hover {
+    background-color: #218838;
+}

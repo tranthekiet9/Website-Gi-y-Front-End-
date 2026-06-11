@@ -1,0 +1,97 @@
+.login-container {
+    margin-top: 140px;
+    margin-bottom: 47px;
+    margin-right: auto;
+    margin-left: auto;
+    align-items: center;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    width: 300px;
+}
+
+.login-box {
+    margin-top:10px;
+    text-align: center;
+}
+
+.input-group {
+    margin: 10px 0;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #1cae1c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.rememberme{
+    text-decoration: none;
+    color:#6d6d6d;
+}
+.additional-options {
+    font-size: 14px;
+    margin: 10px 0;
+    display: flex;
+    margin-top: 5px;
+    gap:40px;
+}
+
+.additional-options a {
+    color: #1cae1c;
+    text-decoration: none;
+}
+
+.or {
+    margin: 10px 0;
+    color: #999;
+}
+
+.social-login {
+    display: flex;
+    justify-content: space-between;
+    
+}
+.social-login button {
+    width: 48%;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    color: white;
+}
+
+.facebook-btn {
+    background-color: #3b5998;
+}
+
+.google-btn {
+    background-color: #db4437;
+}
+
+.signup-link {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.signup-link a {
+    color: #1cae1c;
+    text-decoration: none;
+    font-weight: bold;
+}

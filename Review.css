@@ -1,0 +1,72 @@
+.review-container {
+    width: 600px;
+    margin-top: 100px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+h1{
+    text-align: center;
+}
+.review-form, .review-list {
+    margin-bottom: 20px;
+}
+.review-container input[type="text"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+.review-item {
+    border-bottom: 1px solid #ccc;
+    padding: 10px 0;
+}
+.review-item:last-child {
+    border-bottom: none;
+}
+.review-item .review-meta {
+    font-size: 15px;
+    color: #666;
+}
+.review-item .review-content {
+    margin: 5px 0;
+}
+.review-item .edit-button {
+    background-color: #f0ad4e;
+    border: none;
+    padding: 5px 10px;
+    color: white;
+    cursor: pointer;
+}
+.review-item .save-button {
+    background-color: #5cb85c;
+    border: none;
+    padding: 5px 10px;
+    color: white;
+    cursor: pointer;
+}
+.star-rating {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+.star-rating input {
+    display: none;
+}
+.star-rating label {
+    font-size: 30px;
+    color: #ccc;
+    cursor: pointer;
+}
+.star-rating input:checked ~ label,
+.star-rating label:hover,
+.star-rating label:hover ~ label {
+    color: gold;
+}
